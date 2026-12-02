@@ -1,0 +1,1 @@
+{"description":"VLESS+WS front layer for Naijacloud (Node.js + Xray)","engines":{"node":">=18"},"main":"server.js","name":"naijacloud-xray","private":true,"scripts":{"build":"node download-xray.js","start":"node server.js"},"version":"1.0.0"}
